@@ -92,7 +92,7 @@ export default function App() {
   return (
     <div className="shell"><a className="skip-link" href="#main">Skip to main content</a>
       <header className="topbar">
-        <div className="brand"><img className="brand-logo" src="/edvaron-symbol.svg" alt="Edvaron logo" /><div><strong>AI Visibility Auditor</strong><small>by Edvaron · SEO · AEO · GEO</small></div></div>
+        <div className="brand"><img className="brand-logo" src="/edvaron-symbol.svg" alt="Edvaron logo" /><div><strong>AI Visibility Auditor</strong><small>SEO · AEO · GEO</small></div></div>
         {user ? <div className="account"><span>{user.name}</span><button type="button" className="ghost" onClick={signOut}>Sign out</button></div>
           : <button type="button" className="ghost" onClick={signInDemo}>Use demo account</button>}
       </header>
@@ -109,10 +109,6 @@ export default function App() {
           </form>
           <p id="url-hint" className="url-hint">Enter a public website address. You do not need to type https://</p>
           {loading && <p className="status" role="status">Auditing your website. This usually takes a few seconds.</p>}
-          <div className="examples">Try:
-            {['edvaron.netlify.app', 'testimony-abiola.netlify.app', 'example.com'].map(site =>
-              <button key={site} type="button" className="chip" aria-label={`Use example website ${site}`} onClick={() => setUrl(site)}>{site}</button>)}
-          </div>
           {error && <p className="error" role="alert">{error}</p>}
           <div className="hero-stats">
             <div><strong>20</strong><span>weighted checks</span></div>
@@ -198,7 +194,7 @@ export default function App() {
           <article><h2>3. AI readiness</h2><p>Structured data, llms.txt, AI crawler rules and answer-ready content.</p></article>
         </section>
       </main>
-      <footer>Built by Testimony Abiola · React, Node.js, Express and SQLite · Concept product with seeded demo account, no client data.</footer>
+      <footer>AI Visibility Auditor · SEO, AEO and GEO visibility checks · Concept product with a seeded demo account, no client data.</footer>
     </div>
   );
 }
